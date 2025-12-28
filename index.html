@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Nishanth Aradhya AG - Flutter Developer & Mobile Application Engineer with production apps on Play Store. Specializing in cross-platform development, 60 FPS performance optimization, and offline-first architectures. Open to remote work and relocation to Germany, EU, and globally.">
+    <meta name="keywords"
+        content="Flutter Developer, Mobile Application Engineer, Android Developer, Dart Developer, Cross-Platform Development, Mobile App Developer, Play Store Apps, Performance Optimization, 60 FPS, Offline-First Architecture, TCP/UDP, REST APIs, SQLite, Firebase, AdMob, Google ML Kit, Remote Work, Germany Jobs, EU Jobs, India Developer, Hire Flutter Developer, Software Engineer, MCA Graduate">
+    <meta name="author" content="Nishanth Aradhya AG">
+    <meta name="robots" content="index, follow">
+    <title>Nishanth Aradhya AG | Flutter Developer & Mobile Engineer | Open to Work</title>
+
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Nishanth Aradhya AG - Flutter Developer & Mobile Engineer">
+    <meta property="og:description"
+        content="Building high-performance, cross-platform mobile applications. Open to opportunities in Germany, EU, and globally.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Structured Data for ATS and Search Engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nishanth Aradhya AG",
+        "jobTitle": "Flutter Developer & Mobile Application Engineer",
+        "description": "Mobile Application Engineer specializing in Flutter, cross-platform development, and performance optimization with production apps on Google Play Store.",
+        "email": "aradhyanishanth84@gmail.com",
+        "url": "https://nishanth-aradhya.dev",
+        "sameAs": [
+            "https://www.linkedin.com/in/nishanth-aradhya-a28506203/",
+            "https://github.com/Nishanth619"
+        ],
+        "knowsAbout": ["Flutter", "Dart", "Android", "Mobile Development", "Cross-Platform Development", "Performance Optimization", "REST APIs", "TCP/UDP", "SQLite", "Firebase", "AdMob"],
+        "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "SJCE Mysore"
+        },
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Ateu Softwares"
+        },
+        "nationality": "Indian",
+        "availableForHire": true,
+        "workLocation": {
+            "@type": "Place",
+            "name": "Remote / India / Open to Relocation"
+        }
+    }
+    </script>
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <span class="loader-text">NA</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">Nishanth Aradhya</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <span class="availability-badge">
+                    <span class="pulse"></span>
+                    Open to Work
+                </span>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="gradient-orb gradient-orb-1"></div>
+            <div class="gradient-orb gradient-orb-2"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-name"><span class="name-highlight">Nishanth Aradhya AG</span></h1>
+                <h2 class="hero-title">Flutter Developer | Mobile Application Engineer</h2>
+
+                <p class="hero-description">
+                    I build high-performance, cross-platform mobile applications with a strong focus on
+                    <span class="highlight">performance optimization</span>,
+                    <span class="highlight">scalability</span>, and
+                    <span class="highlight">clean architecture</span>.
+                </p>
+                <p class="hero-availability">
+                    <strong>🌍 Available for remote work worldwide</strong> • Open to relocation (Germany, EU, Global)
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="assets/resume(28-12-2025).pdf" target="_blank" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7,10 12,15 17,10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        View Projects
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12,5 19,12 12,19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="https://www.nexaaradhya.site/" target="_blank" class="btn btn-accent">
+                        🌐 My Project Showcase
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label">Published Apps</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-target="60">0</span>
+                        <span class="stat-suffix">FPS</span>
+                        <span class="stat-label">UI Performance</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number" data-target="95">0</span>
+                        <span class="stat-suffix">%</span>
+                        <span class="stat-label">Code Reuse</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="circle-wrapper">
+                    <div class="circle-glow"></div>
+                    <div class="big-circle">
+                        <img src="assets/profile.png" alt="Nishanth Aradhya AG" class="circle-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="6,9 12,15 18,9"></polyline>
+                </svg>
+            </div>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Passionate About Building<br><span class="gradient-text">Exceptional Mobile
+                        Experiences</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <p class="about-text">
+                        I am a <strong>Flutter Developer</strong> and <strong>Mobile Application Engineer</strong> with
+                        experience building production-grade applications published on the Google Play Store. I
+                        specialize
+                        in performance optimization, offline-first architectures, and scalable cross-platform mobile
+                        systems.
+                    </p>
+                    <p class="about-text">
+                        I focus on writing clean, maintainable code while ensuring smooth <strong>60 FPS user
+                            experiences</strong>
+                        on both high-end and low-end devices.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"></polyline>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Performance Optimization</h4>
+                                <p>Consistent 60 FPS rendering across devices</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"></path>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Cross-Platform Development</h4>
+                                <p>Flutter for Android, iOS, Windows & Linux</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Offline-First Architecture</h4>
+                                <p>Robust apps that work without internet</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path
+                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>Networking</h4>
+                                <p>TCP/UDP and REST APIs integration</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <div class="highlight-text">
+                                <h4>AdMob & Play Store</h4>
+                                <p>Monetization and deployment expertise</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-card glass-card reveal">
+                    <div class="card-header">
+                        <span class="card-icon">🎓</span>
+                        <h3>Education</h3>
+                    </div>
+                    <div class="education-list">
+                        <div class="education-item">
+                            <div class="education-year">2022 - 2024</div>
+                            <h4>Master of Computer Applications (MCA)</h4>
+                            <p>SJCE Mysore</p>
+                        </div>
+                        <div class="education-item">
+                            <div class="education-year">2019 - 2022</div>
+                            <h4>Bachelor of Computer Applications (BCA)</h4>
+                            <p>NIE FGC Mysore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <div class="section-header centered">
+                <span class="section-tag">Technical Skills</span>
+                <h2 class="section-title">Technologies I Work With</h2>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Mobile Development -->
+                <div class="skill-category reveal">
+                    <h3 class="category-title">
+                        <span class="category-icon">📱</span>
+                        Mobile Development
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+                                    alt="Flutter" width="24" height="24">
+                                <span>Flutter</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg"
+                                    alt="Dart" width="24" height="24">
+                                <span>Dart</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg"
+                                    alt="Android" width="24" height="24">
+                                <span>Android</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Database -->
+                <div class="skill-category reveal">
+                    <h3 class="category-title">
+                        <span class="category-icon">🗄️</span>
+                        Backend & Database
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
+                                    alt="PHP" width="24" height="24">
+                                <span>PHP</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+                                    alt="MySQL" width="24" height="24">
+                                <span>MySQL</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
+                                    alt="SQLite" width="24" height="24">
+                                <span>SQLite</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
+                                    alt="Firebase" width="24" height="24">
+                                <span>Firebase</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Networking & APIs -->
+                <div class="skill-category reveal">
+                    <h3 class="category-title">
+                        <span class="category-icon">🌐</span>
+                        Networking & APIs
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e67e50"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                </svg>
+                                <span>REST APIs</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e67e50"
+                                    stroke-width="2">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                </svg>
+                                <span>TCP/UDP Sockets</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Services -->
+                <div class="skill-category reveal">
+                    <h3 class="category-title">
+                        <span class="category-icon">🛠️</span>
+                        Tools & Services
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                                    alt="Git" width="24" height="24">
+                                <span>Git</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e67e50"
+                                    stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                                <span>AdMob</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#e67e50"
+                                    stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="M21 21l-4.35-4.35"></path>
+                                </svg>
+                                <span>Google ML Kit</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <div class="section-header centered">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Production-grade applications with measurable impact</p>
+                <a href="https://www.nexaaradhya.site/" target="_blank" class="btn btn-secondary"
+                    style="margin-top: 1rem;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    View Full Project Details
+                </a>
+            </div>
+
+            <div class="projects-grid">
+                <!-- NearTransfer -->
+                <article class="project-card reveal" data-category="mobile">
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">NearTransfer</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/your-username/neartransfer" target="_blank"
+                                    class="project-link" title="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <p class="project-tagline">Cross-Platform File Sharing Application</p>
+                        <p class="project-description">A high-speed local file sharing application designed to
+                            outperform traditional Bluetooth-based solutions.</p>
+
+                        <div class="project-story">
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Achieved <strong>50MB/s+</strong> transfer speeds — <strong>10x faster</strong> than
+                                    Bluetooth</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Supports large file transfers up to <strong>5GB+</strong></p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p><strong>95%</strong> shared codebase across Android, iOS, Windows, Linux</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>TCP/UDP</span>
+                            <span>SQLite</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FrameCraft Studio -->
+
+                <!-- PDF Hub -->
+                <article class="project-card reveal" data-category="mobile">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">PDF Hub</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/your-username/pdfhub" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                                <a href="#" target="_blank" class="project-link" title="Play Store">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                        <path
+                                            d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <p class="project-tagline">Privacy-First PDF Toolkit (Published on Play Store)</p>
+                        <p class="project-description">An offline-first PDF utility application focused on user privacy
+                            and performance.</p>
+
+                        <div class="project-story">
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p><strong>15+</strong> PDF tools including merge, split, and compress</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>OCR powered by Google ML Kit with <strong>98%</strong> accuracy</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Fully <strong>offline</strong> document processing</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Google ML Kit</span>
+                            <span>AdMob</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FrameCraft Studio -->
+                <article class="project-card reveal" data-category="creative">
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">FrameCraft Studio</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/your-username/framecraft" target="_blank"
+                                    class="project-link" title="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <p class="project-tagline">Stop Motion Animation Creator</p>
+                        <p class="project-description">A performance-focused stop motion animation application with
+                            advanced rendering capabilities.</p>
+
+                        <div class="project-story">
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Renders <strong>1,000+</strong> frames into <strong>1080p</strong> MP4 videos</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Custom drawing engine with <strong>sub-16 ms</strong> input latency</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Efficient asset management for large datasets</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>FFmpeg</span>
+                            <span>CustomPainter</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Focus Hub -->
+                <article class="project-card reveal" data-category="productivity">
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">Focus Hub</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/your-username/focushub" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <p class="project-tagline">Gamified Productivity Application</p>
+                        <p class="project-description">A productivity app designed to improve focus and study
+                            consistency through gamification.</p>
+
+                        <div class="project-story">
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Improved user retention by approximately <strong>20%</strong></p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Visualizes long-term productivity trends</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Reliable background execution with accurate timers</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Hive DB</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SmartZip -->
+                <article class="project-card reveal" data-category="utility">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">SmartZip</h3>
+                            <div class="project-links">
+                                <a href="https://github.com/your-username/smartzip" target="_blank" class="project-link"
+                                    title="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <p class="project-tagline">File Compression Utility</p>
+                        <p class="project-description">A lightweight file compression app optimized for mobile
+                            performance.</p>
+
+                        <div class="project-story">
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Reduced video file sizes by up to <strong>80%</strong></p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Background compression using Flutter Isolates</p>
+                            </div>
+                            <div class="story-item">
+                                <span class="story-label">Highlight</span>
+                                <p>Maintains stable <strong>60 FPS</strong> UI performance</p>
+                            </div>
+                        </div>
+
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Isolates</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="section-container">
+            <div class="section-header centered">
+                <span class="section-tag">Career</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-info">
+                                <h3>Software Developer</h3>
+                                <p class="company">Ateu Softwares</p>
+                                <p class="location">📍 Mysore, India</p>
+                            </div>
+                            <span class="timeline-date">Oct 2024 – Present</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Developed RESTful APIs using PHP and MySQL for mobile applications</li>
+                            <li>Optimized animation pipelines to consistently maintain 60 FPS</li>
+                            <li>Integrated Flutter frontends with backend systems</li>
+                            <li>Collaborated with cross-functional teams to deliver stable production features</li>
+                        </ul>
+                        <div class="timeline-tech">
+                            <span>Flutter</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>REST API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header centered">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-subtitle">Open to opportunities in Germany, EU, and globally</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:aradhyanishanth84@gmail.com" class="contact-card glass-card reveal">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Email</h4>
+                        <p>aradhyanishanth84@gmail.com</p>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/nishanth-aradhya-a28506203/" target="_blank"
+                    class="contact-card glass-card reveal">
+                    <div class="contact-icon linkedin">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </div>
+                    <div class="contact-info">
+                        <h4>LinkedIn</h4>
+                        <p>nishanth-aradhya</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/Nishanth619" target="_blank" class="contact-card glass-card reveal">
+                    <div class="contact-icon github">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </div>
+                    <div class="contact-info">
+                        <h4>GitHub</h4>
+                        <p>View My Code</p>
+                    </div>
+                </a>
+
+                <div class="contact-card glass-card reveal">
+                    <div class="contact-icon location">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Location</h4>
+                        <p>India • Open to Global Relocation</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-box glass-card reveal">
+                <h3>Ready to discuss opportunities?</h3>
+                <p>I'm actively looking for Flutter Developer and Mobile Engineer roles in Germany, EU, and remote-first
+                    companies.</p>
+                <p class="cta-details">
+                    <span>✓ Available for immediate start</span>
+                    <span>✓ Flexible time zones (IST +5:30)</span>
+                    <span>✓ Open to visa sponsorship & relocation</span>
+                </p>
+                <a href="mailto:aradhyanishanth84@gmail.com" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                        <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                    Send Me an Email
+                </a>
+                <p class="response-time">Typically responds within 24 hours</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2024 Nishanth Aradhya AG. Built with dedication.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18,15 12,9 6,15" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
